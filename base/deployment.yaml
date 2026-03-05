@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: hireai
-          image: ghcr.io/vinodkumarpeddi/interviewer:latest
+          image: ghcr.io/vinodkumarpeddi/ai_interviewer:latest
           ports:
             - containerPort: 8080
               protocol: TCP
