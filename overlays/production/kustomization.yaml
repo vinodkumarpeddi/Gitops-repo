@@ -8,4 +8,4 @@ resources:
 
 images:
   - name: ghcr.io/vinodkumarpeddi/interviewer
-    newTag: latest
+    newTag: 84259d5
