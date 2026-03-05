@@ -8,4 +8,4 @@ resources:
 
 images:
   - name: ghcr.io/vinodkumarpeddi/ai_interviewer
-    newTag: "5d956db"
+    newTag: "b2e55ec"
